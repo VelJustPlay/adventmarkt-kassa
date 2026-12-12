@@ -1,16 +1,21 @@
 :root {
-  --text: #111827;
-  --muted: #6b7280;
-  --border: #e5e7eb;
-  --border-dark: #d1d5db;
-  --surface: #f9fafb;
-  --surface-2: #f3f4f6;
+  color-scheme: dark;
+  --bg: #16181b;
+  --card: #1d2023;
+  --text: #e6e5e1;
+  --muted: #9aa0a6;
+  --border: #2d3237;
+  --border-dark: #3d4349;
+  --surface: #22262a;
+  --surface-2: #2a2f34;
   --green: #22c55e;
   --green-dark: #16a34a;
   --green-ink: #052e16;
-  --green-pale: #f0fdf4;
-  --red: #dc2626;
-  --red-pale: #fef2f2;
+  --green-pale: #172a1e;
+  --green-line: #2f6b47;
+  --green-text: #86efac;
+  --red: #f87171;
+  --red-pale: #2b191b;
   --font: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
 }
 
@@ -27,7 +32,7 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  background: #fff;
+  background: var(--bg);
   color: var(--text);
   font-family: var(--font);
   font-size: 15px;
@@ -96,7 +101,7 @@ svg {
   padding: 8px 12px;
   border-radius: 6px;
   background: var(--text);
-  color: #fff;
+  color: var(--bg);
   font-size: 13px;
   text-decoration: none;
 }
@@ -108,7 +113,7 @@ svg {
 /* Kopfzeile */
 
 .topbar {
-  background: #fff;
+  background: var(--card);
   border-bottom: 1px solid var(--border);
 }
 
@@ -146,7 +151,7 @@ svg {
   padding: 0 12px;
   border: 1px solid var(--border-dark);
   border-radius: 8px;
-  background: #fff;
+  background: var(--card);
   font-size: 13px;
   font-weight: 500;
   white-space: nowrap;
@@ -205,8 +210,8 @@ svg {
   padding: 0 12px;
   border: 1px solid var(--border-dark);
   border-radius: 8px;
-  background: #fff;
-  color: #374151;
+  background: var(--card);
+  color: var(--text);
   font-size: 13px;
   font-weight: 500;
 }
@@ -218,7 +223,7 @@ svg {
 .tab[aria-pressed='true'] {
   border-color: var(--text);
   background: var(--text);
-  color: #fff;
+  color: var(--bg);
 }
 
 /* Artikel */
@@ -235,13 +240,13 @@ svg {
   padding: 10px;
   border: 1px solid var(--border);
   border-radius: 10px;
-  background: #fff;
+  background: var(--card);
   text-align: left;
   transition: border-color 0.12s ease, background 0.12s ease;
 }
 
 .item-card:hover {
-  border-color: #9ca3af;
+  border-color: var(--border-dark);
   background: var(--surface);
 }
 
@@ -324,7 +329,7 @@ svg {
   overflow: hidden;
   border: 1px solid var(--border);
   border-radius: 12px;
-  background: #fff;
+  background: var(--card);
 }
 
 .bon-head {
@@ -371,7 +376,7 @@ svg {
 }
 
 .link-btn:disabled {
-  color: #9ca3af;
+  color: var(--muted);
   text-decoration: none;
   cursor: default;
 }
@@ -538,7 +543,7 @@ svg {
   align-items: baseline;
   justify-content: space-between;
   gap: 10px;
-  color: #4b5563;
+  color: var(--muted);
   font-size: 13px;
 }
 
@@ -595,8 +600,8 @@ svg {
 
 .checkout:disabled {
   border-color: var(--border);
-  background: var(--border);
-  color: #9ca3af;
+  background: var(--surface-2);
+  color: var(--muted);
   cursor: not-allowed;
 }
 
@@ -637,13 +642,13 @@ svg {
   overscroll-behavior: contain;
   border: 1px solid var(--border);
   border-radius: 12px;
-  background: #fff;
+  background: var(--card);
   color: var(--text);
-  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.18);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.5);
 }
 
 .dialog::backdrop {
-  background: rgba(17, 24, 39, 0.45);
+  background: rgba(0, 0, 0, 0.62);
 }
 
 .dialog-head {
@@ -668,7 +673,7 @@ svg {
   height: 32px;
   border: 1px solid var(--border);
   border-radius: 8px;
-  color: #4b5563;
+  color: var(--muted);
   font-size: 20px;
   line-height: 1;
 }
@@ -729,7 +734,7 @@ svg {
   height: 40px;
   border: 1px solid var(--border-dark);
   border-radius: 8px;
-  background: #fff;
+  background: var(--card);
   font-size: 13px;
   font-weight: 600;
   font-variant-numeric: tabular-nums;
@@ -751,7 +756,7 @@ svg {
   margin-top: 16px;
   padding-bottom: 8px;
   border-bottom: 1px solid var(--border);
-  color: #374151;
+  color: var(--muted);
   font-size: 14px;
 }
 
@@ -771,10 +776,10 @@ svg {
   gap: 10px;
   margin-top: 10px;
   padding: 9px 12px;
-  border: 1px solid #bbf7d0;
+  border: 1px solid var(--green-line);
   border-radius: 8px;
   background: var(--green-pale);
-  color: #14532d;
+  color: var(--green-text);
 }
 
 .change-row span {
@@ -791,9 +796,9 @@ svg {
 }
 
 .change-row.is-short {
-  border-color: #fecaca;
+  border-color: #7f3a3a;
   background: var(--red-pale);
-  color: #991b1b;
+  color: #fca5a5;
 }
 
 .keypad {
@@ -825,7 +830,7 @@ svg {
 .key-back {
   display: grid;
   place-items: center;
-  color: #4b5563;
+  color: var(--muted);
 }
 
 .finish {
@@ -847,8 +852,8 @@ svg {
 
 .finish:disabled {
   border-color: var(--border);
-  background: var(--border);
-  color: #9ca3af;
+  background: var(--surface-2);
+  color: var(--muted);
   cursor: not-allowed;
 }
 
@@ -912,17 +917,17 @@ svg {
   justify-content: space-between;
   gap: 10px;
   padding: 3px 1px;
-  color: #374151;
+  color: var(--text);
   font-size: 13px;
 }
 
 .done-change {
   margin-top: 14px;
   padding: 10px 12px;
-  border: 1px solid #bbf7d0;
+  border: 1px solid var(--green-line);
   border-radius: 8px;
   background: var(--green-pale);
-  color: #14532d;
+  color: var(--green-text);
 }
 
 .done-change span {
@@ -1014,7 +1019,7 @@ svg {
 
 .info-card p {
   margin-top: 2px;
-  color: #4b5563;
+  color: var(--muted);
   font-size: 12.5px;
   line-height: 1.5;
 }
@@ -1045,11 +1050,12 @@ svg {
   gap: 14px;
   max-width: calc(100vw - 24px);
   padding: 10px 14px;
+  border: 1px solid var(--border-dark);
   border-radius: 8px;
-  background: var(--text);
-  color: #fff;
+  background: var(--surface-2);
+  color: var(--text);
   font-size: 13px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
   opacity: 0;
   pointer-events: none;
   transform: translate(-50%, 8px);
@@ -1063,7 +1069,7 @@ svg {
 }
 
 .toast-action {
-  color: #86efac;
+  color: var(--green-text);
   font-size: 12.5px;
   font-weight: 600;
   text-decoration: underline;
@@ -1113,8 +1119,8 @@ svg {
     gap: 12px;
     padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
     border-top: 1px solid var(--border);
-    background: #fff;
-    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.06);
+    background: var(--card);
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.35);
   }
 
   .mobile-total {
@@ -1152,8 +1158,8 @@ svg {
 
   .mobile-checkout:disabled {
     border-color: var(--border);
-    background: var(--border);
-    color: #9ca3af;
+    background: var(--surface-2);
+    color: var(--muted);
     cursor: not-allowed;
   }
 
