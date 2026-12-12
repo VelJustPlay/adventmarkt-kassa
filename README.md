@@ -6,7 +6,7 @@ Keine Anmeldung, kein Server, keine Installation. Ein Browser genügt.
 
 ## Funktionen
 
-- 16 Artikel aus den Preislisten 2026, in vier Kategorien
+- 14 Artikel aus den Preislisten 2026, in vier Kategorien
 - Pfand: € 2,00 pro Häferl, € 1,00 pro Flasche oder Dose, Bier ohne Pfand
 - Artikel einzeln hinzufügen und entfernen, Menge mit **+** und **−** ändern
 - Bon leeren und mit **Rückgängig** wiederherstellen
@@ -37,9 +37,7 @@ Dann <http://localhost:5173> öffnen. Wer die Seite auf GitHub Pages veröffentl
 | Kaltgetränke | Soft Drinks Dose | € 2,50 | € 1,00 |
 | Kaltgetränke | Mineral | € 2,00 | € 1,00 |
 | Kaltgetränke | Red Bull | € 3,50 | € 1,00 |
-| Speisen | Leberkässemmel normal | € 4,00 | – |
-| Speisen | Leberkässemmel Käse | € 4,00 | – |
-| Speisen | Leberkässemmel Chili | € 4,00 | – |
+| Speisen | Leberkässemmel (normal, Käse oder Chili) | € 4,00 | – |
 | Speisen | Raclettebrot mit Toppings | € 4,00 | – |
 | Speisen | Kuchen | € 2,00 | – |
 | Geschenke | Gebrannte Mandeln ¼ kg | € 4,00 | – |

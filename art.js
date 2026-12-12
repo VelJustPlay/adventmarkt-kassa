@@ -131,36 +131,6 @@ export const art = {
   </g>
 </svg>`,
 
-  'leberkaes-kaese': `<svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
-  ${shadow}
-  <path d="M24 76c0-3 3-4.5 6-4.5h60c3 0 6 1.5 6 4.5v3c0 8-16 13-36 13S24 87 24 79Z" fill="#d99a4e" stroke="#6b3f1d" stroke-width="3.2"/>
-  <rect x="17" y="63" width="86" height="15" rx="7.5" fill="#d98b8c" stroke="#6b3f1d" stroke-width="3"/>
-  <path d="M24 67c0-16 16-27 36-27s36 11 36 27c-10 4-23 6-36 6s-26-2-36-6Z" fill="#e2a860" stroke="#6b3f1d" stroke-width="3.2"/>
-  <path d="M26 68c7 4 14 0 21 2s13 0 20 2 13-1 18-3l-2 7c-6 3-10-1-16 1s-12-1-18 1-13 0-17-2Z" fill="#f2c65c" stroke="#8b6428" stroke-width="2.2" stroke-linejoin="round"/>
-  <path d="M36 71c5 2 9-1 14 1M62 72c4 1 7-1 11 0" stroke="#f8dda0" stroke-width="2" stroke-linecap="round" fill="none"/>
-  <g fill="#f7e6bf">
-    <ellipse cx="48" cy="54" rx="2.2" ry="1.3" transform="rotate(-20 48 54)"/>
-    <ellipse cx="68" cy="50" rx="2.2" ry="1.3" transform="rotate(14 68 50)"/>
-    <ellipse cx="55" cy="61" rx="1.9" ry="1.1" transform="rotate(24 55 61)"/>
-  </g>
-</svg>`,
-
-  'leberkaes-chili': `<svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
-  ${shadow}
-  <path d="M24 76c0-3 3-4.5 6-4.5h60c3 0 6 1.5 6 4.5v3c0 8-16 13-36 13S24 87 24 79Z" fill="#d99a4e" stroke="#6b3f1d" stroke-width="3.2"/>
-  <rect x="17" y="63" width="86" height="15" rx="7.5" fill="#d98b8c" stroke="#6b3f1d" stroke-width="3"/>
-  <path d="M22 72c9 3 18-1 27 1s18-1 27 1 14 0 22-2" stroke="#e8b63f" stroke-width="2.8" stroke-linecap="round" fill="none"/>
-  <path d="M24 67c0-16 16-27 36-27s36 11 36 27c-10 4-23 6-36 6s-26-2-36-6Z" fill="#e2a860" stroke="#6b3f1d" stroke-width="3.2"/>
-  <path d="M32 74h6M49 75h6M67 74h6M84 75h5" stroke="#b23a30" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M75 55c6-3 12 1 11 7-1 5-6 7-10 4" fill="none" stroke="#b23a30" stroke-width="4.2" stroke-linecap="round"/>
-  <path d="M77 54c0-3-2-4.5-4.5-4.5" fill="none" stroke="#587a3a" stroke-width="2.6" stroke-linecap="round"/>
-  <g fill="#f7e6bf">
-    <ellipse cx="47" cy="53" rx="2.2" ry="1.3" transform="rotate(-20 47 53)"/>
-    <ellipse cx="60" cy="61" rx="1.9" ry="1.1" transform="rotate(24 60 61)"/>
-    <ellipse cx="66" cy="48" rx="2" ry="1.2" transform="rotate(14 66 48)"/>
-  </g>
-</svg>`,
-
   raclettebrot: `<svg viewBox="0 0 120 120" aria-hidden="true" focusable="false">
   ${shadow}
   <path d="M45 32c-3-4 3-7 0-12M60 29c-3-4 3-7 0-12M75 32c-3-4 3-7 0-12" stroke="#cbb994" stroke-width="2.6" stroke-linecap="round" fill="none" opacity=".8"/>

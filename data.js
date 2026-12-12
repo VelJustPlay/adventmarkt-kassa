@@ -21,9 +21,7 @@ export const articles = [
   { id: 'redbull', name: 'Red Bull', category: 'kalt', price: 350, pfand: 100, note: 'Dose' },
 
   // Speisen
-  { id: 'leberkaes', name: 'Leberkässemmel', category: 'speisen', price: 400, pfand: 0, note: 'normal' },
-  { id: 'leberkaes-kaese', name: 'Leberkässemmel Käse', category: 'speisen', price: 400, pfand: 0, note: 'mit Käse' },
-  { id: 'leberkaes-chili', name: 'Leberkässemmel Chili', category: 'speisen', price: 400, pfand: 0, note: 'mit Chili' },
+  { id: 'leberkaes', name: 'Leberkässemmel', category: 'speisen', price: 400, pfand: 0, note: 'normal, Käse oder Chili' },
   { id: 'raclettebrot', name: 'Raclettebrot', category: 'speisen', price: 400, pfand: 0, note: 'mit Toppings' },
   { id: 'kuchen', name: 'Kuchen', category: 'speisen', price: 200, pfand: 0, note: 'Stück' },
 
