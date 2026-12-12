@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adventmarkt 2026 · Kassa</title>
+  <meta name="description" content="Einfache Kassa für den Adventmarkt 2026: Artikel antippen, Pfand und Summe berechnen, Rückgeld ausgeben.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#katalog">Zum Katalog</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <h1>Adventmarkt 2026 <span class="tag">Kassa</span></h1>
+      <button class="info-btn" id="pfandBtn" type="button" aria-haspopup="dialog">Pfand-Info</button>
+    </div>
+  </header>
+
+  <main class="layout" id="katalog">
+    <section class="catalog" aria-labelledby="catalogTitle">
+      <div class="catalog-head">
+        <h2 id="catalogTitle">Artikel</h2>
+        <p class="catalog-hint">Antippen, um ihn auf den Bon zu legen.</p>
+      </div>
+
+      <div class="tabs" id="tabs" aria-label="Kategorien"></div>
+
+      <div class="grid" id="grid"></div>
+
+      <p class="catalog-note">
+        Häferl-Pfand zurück an jedem Getränkestand. Flaschen und Dosen nur bei uns.
+      </p>
+    </section>
+
+    <aside class="bon" id="bon" aria-labelledby="bonTitle">
+      <header class="bon-head">
+        <div class="bon-title">
+          <h2 id="bonTitle">Bon</h2>
+          <span class="bon-no" id="bonNo">Nr. 0001</span>
+        </div>
+        <button class="link-btn" id="clearBtn" type="button" disabled>Leeren</button>
+      </header>
+
+      <div class="bon-body" id="cartItems"></div>
+
+      <footer class="bon-foot">
+        <dl class="totals">
+          <div class="total-row">
+            <dt>Zwischensumme</dt>
+            <dd id="subTotal">€ 0,00</dd>
+          </div>
+          <div class="total-row">
+            <dt>Pfand <span class="deposit-count" id="pfandCount" hidden></span></dt>
+            <dd id="pfandTotal">€ 0,00</dd>
+          </div>
+          <div class="total-row grand">
+            <dt>Gesamt</dt>
+            <dd id="grandTotal">€ 0,00</dd>
+          </div>
+        </dl>
+        <button class="checkout" id="checkoutBtn" type="button" disabled>
+          <span>Abschließen</span>
+          <span class="checkout-amt" id="checkoutAmt">€ 0,00</span>
+        </button>
+        <p class="bon-note">Pfand ist im Gesamt enthalten.</p>
+      </footer>
+    </aside>
+  </main>
+
+  <div class="mobile-bar" id="mobileBar">
+    <div class="mobile-total">
+      <span>Gesamt</span>
+      <strong id="mobileTotal">€ 0,00</strong>
+    </div>
+    <button class="mobile-checkout" id="mobileCheckout" type="button" disabled>Abschließen</button>
+  </div>
+
+  <dialog class="dialog pay-dialog" id="payDialog" aria-labelledby="payTitle">
+    <header class="dialog-head">
+      <h2 id="payTitle">Zahlung</h2>
+      <button class="close-btn" type="button" data-close="payDialog" aria-label="Zahlung schließen">×</button>
+    </header>
+
+    <div class="pay-body">
+      <div class="due">
+        <p class="due-label">Zu zahlen</p>
+        <p class="due-amount" id="payTotal">€ 0,00</p>
+        <p class="due-meta" id="payMeta"></p>
+      </div>
+
+      <div class="quick">
+        <p class="quick-label">Schnellwahl</p>
+        <div class="quick-grid" id="quickCash"></div>
+      </div>
+
+      <div class="given-row">
+        <span>Gegeben</span>
+        <strong id="givenValue">€ 0,00</strong>
+      </div>
+
+      <div class="change-row" id="changeBox">
+        <span id="changeLabel">Rückgeld</span>
+        <strong id="changeValue">€ 0,00</strong>
+      </div>
+
+      <div class="keypad" id="keypad">
+        <button class="key" type="button" data-key="1">1</button>
+        <button class="key" type="button" data-key="2">2</button>
+        <button class="key" type="button" data-key="3">3</button>
+        <button class="key" type="button" data-key="4">4</button>
+        <button class="key" type="button" data-key="5">5</button>
+        <button class="key" type="button" data-key="6">6</button>
+        <button class="key" type="button" data-key="7">7</button>
+        <button class="key" type="button" data-key="8">8</button>
+        <button class="key" type="button" data-key="9">9</button>
+        <button class="key" type="button" data-key=",">,</button>
+        <button class="key" type="button" data-key="0">0</button>
+        <button class="key key-back" type="button" data-key="back" aria-label="Letzte Ziffer löschen">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+            <path d="M9 5h9a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H9l-6-7 6-7z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+            <path d="M11 9.5l5 5M16 9.5l-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <button class="finish" id="finishBtn" type="button" disabled>Fertig</button>
+      <p class="pay-hint" id="payHint">Betrag eingeben oder Schnellwahl tippen.</p>
+    </div>
+  </dialog>
+
+  <dialog class="dialog done-dialog" id="doneDialog" aria-labelledby="doneTitle">
+    <p class="done-no" id="doneNo">Nr. 0001</p>
+    <div class="done-check" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="30" height="30" fill="none">
+        <path d="M7 16.5l6 6L25 9.5" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <h2 id="doneTitle">Fertig!</h2>
+    <p class="done-sub" id="doneSub"></p>
+
+    <ul class="done-items" id="doneItems"></ul>
+
+    <div class="done-change">
+      <span id="doneChangeLabel">Rückgeld</span>
+      <strong id="doneChange">€ 0,00</strong>
+    </div>
+
+    <dl class="done-meta">
+      <div><dt>Gesamt</dt><dd id="doneTotal">€ 0,00</dd></div>
+      <div><dt>Gegeben</dt><dd id="doneGiven">€ 0,00</dd></div>
+    </dl>
+
+    <button class="finish" id="newSaleBtn" type="button">Neuer Verkauf</button>
+  </dialog>
+
+  <dialog class="dialog info-dialog" id="pfandDialog" aria-labelledby="pfandTitle">
+    <header class="dialog-head">
+      <h2 id="pfandTitle">Pfand</h2>
+      <button class="close-btn" type="button" data-close="pfandDialog" aria-label="Pfand-Info schließen">×</button>
+    </header>
+
+    <div class="info-body">
+      <div class="info-card">
+        <div class="info-art" data-art="punsch" aria-hidden="true"></div>
+        <div>
+          <h3>Heiße Getränke</h3>
+          <p><strong>€ 2,00 Pfand</strong> pro Häferl. Rückgabe an jedem Stand, der Getränke ausschenkt.</p>
+        </div>
+      </div>
+
+      <div class="info-card">
+        <div class="info-art" data-art="mineral" aria-hidden="true"></div>
+        <div>
+          <h3>Kalte Getränke</h3>
+          <p><strong>€ 1,00 Pfand</strong> pro Flasche oder Dose. Rückgabe nur an unserem Stand.</p>
+        </div>
+      </div>
+
+      <p class="info-note">
+        Bier in der 0,33-l-Flasche hat kein Pfand. Der Pfand ist im Gesamtbetrag bereits enthalten.
+      </p>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <p class="sr-only" id="live" aria-live="polite"></p>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
