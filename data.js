@@ -15,8 +15,8 @@ export const articles = [
 
   // Kaltgetränke · € 1,00 Pfand (außer Bier)
   { id: 'bier', name: 'Bier 0,33 l', category: 'kalt', price: 350, pfand: 0, note: 'Flasche' },
-  { id: 'alkoholfrei', name: 'Alkoholfrei', category: 'kalt', price: 300, pfand: 100, note: 'Flasche' },
-  { id: 'alkoholfrei-dose', name: 'Alkoholfreie Dose', category: 'kalt', price: 250, pfand: 100, note: 'Dose' },
+  { id: 'alkoholfrei', name: 'Soft Drinks', category: 'kalt', price: 300, pfand: 100, note: 'Flasche' },
+  { id: 'alkoholfrei-dose', name: 'Soft Drinks Dose', category: 'kalt', price: 250, pfand: 100, note: 'Dose' },
   { id: 'mineral', name: 'Mineral', category: 'kalt', price: 200, pfand: 100, note: 'Flasche' },
   { id: 'redbull', name: 'Red Bull', category: 'kalt', price: 350, pfand: 100, note: 'Dose' },
 

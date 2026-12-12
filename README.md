@@ -33,8 +33,8 @@ Dann <http://localhost:5173> öffnen. Wer die Seite auf GitHub Pages veröffentl
 | Heißgetränke | Punsch | € 4,00 | € 2,00 |
 | Heißgetränke | Glühmost | € 4,00 | € 2,00 |
 | Kaltgetränke | Bier 0,33 l | € 3,50 | – |
-| Kaltgetränke | Alkoholfrei (Flasche) | € 3,00 | € 1,00 |
-| Kaltgetränke | Alkoholfreie Dose | € 2,50 | € 1,00 |
+| Kaltgetränke | Soft Drinks (Flasche) | € 3,00 | € 1,00 |
+| Kaltgetränke | Soft Drinks Dose | € 2,50 | € 1,00 |
 | Kaltgetränke | Mineral | € 2,00 | € 1,00 |
 | Kaltgetränke | Red Bull | € 3,50 | € 1,00 |
 | Speisen | Leberkässemmel normal | € 4,00 | – |
